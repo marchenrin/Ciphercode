@@ -3,11 +3,12 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
  */
 package ciphercode;
-
 /**
  *
  * @author Admin
  */
 public class Message {
-    
+    public static void main(String[] args) {
+        System.out.println("Farhana suka jungwon!");
+    }
 }
