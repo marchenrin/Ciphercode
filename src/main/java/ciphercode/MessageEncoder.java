@@ -1,7 +1,14 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
+ */
 package ciphercode;
 
+/**
+ *
+ * @author ASUS
+ */
 public class MessageEncoder {
-    
     // Validate that the input is not null or empty
     public boolean validateInput(String input) {
         if (input == null || input.trim().isEmpty()) {
