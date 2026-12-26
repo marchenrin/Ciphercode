@@ -28,13 +28,13 @@ public class MessageEncoder {
     }
 
     // Encode an entire message (supports multi-word input)
-    public String encodeMessage(String text) {
-        if (!validateInput(text)) {
+    public String encodeMessage(String rawText) {
+        if (!validateInput(rawText)) {
             return "";
         }
 
         // Split the message into words using one or more spaces as the delimiter
-        String[] words = text.trim().split(" ");
+        String[] words = rawText.trim().split(" ");
         StringBuilder encodedMessage = new StringBuilder();
 
         for (int i = 0; i < words.length; i++) {
